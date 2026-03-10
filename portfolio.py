@@ -3,7 +3,7 @@ import streamlit as st
 # ── Page config ────────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="Were Fidel Castro | Portfolio",
-    page_icon="🔱",
+    page_icon="⚡",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -717,14 +717,14 @@ with hero_col:
     st.markdown("""
     <div class="hero-wrapper">
         <div class="hero-grid-line"></div>
-        <div class="hero-tag">⚡ Portfolio v1.0 — 2026</div>
+        <div class="hero-tag">⚡ Software Engineer — 2026</div>
         <div class="hero-name">Were <span>Fidel</span> Castro</div>
         <div class="hero-tagline">Python Fullstack Developer &nbsp;|&nbsp; Data Scientist</div>
         <div class="hero-divider"></div>
         <div class="hero-contact">
             <a href="mailto:werecastro2006@gmail.com">✉ werecastro2006@gmail.com</a>
             <a href="https://github.com/b100mBUG" target="_blank">⌥ github.com/b100mBUG</a>
-            <a href="#">◈ Egerton University — CS, Year 1</a>
+            <a href="#">◈ Egerton University · Computer Science</a>
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -754,8 +754,8 @@ with main:
         <div class="about-grid">
             <div>
                 <div class="about-text">
-                    I'm a <strong>Year 1 Computer Science student</strong> at Egerton University with a
-                    production-level portfolio that goes far beyond the classroom.
+                    I am a <strong>Software Engineer</strong> based in Kenya,
+                    building and shipping real-world systems across the full stack.
                     <br><br>
                     I build <strong>end-to-end systems</strong> — from blazing-fast FastAPI backends
                     running live on Render with real PostgreSQL databases, to polished
@@ -817,20 +817,13 @@ with main:
             <div>
                 <div class="timeline-dot"></div>
                 <div class="timeline-title">BSc. Computer Science</div>
-                <div class="timeline-sub">Egerton University &nbsp;·&nbsp; Year 1</div>
+                <div class="timeline-sub">Egerton University &nbsp;·&nbsp; Computer Science</div>
             </div>
         </div>
         <div style="margin-bottom: 40px;"></div>
         """, unsafe_allow_html=True)
 
-        st.markdown("""
-        <div class="highlight-box">
-            <div class="highlight-text">
-                While they are still learning syntax, I'm deploying
-                full-stack applications to production — building real tools that solve real problems.
-            </div>
-        </div>
-        """, unsafe_allow_html=True)
+
 
     # ══════════════════════════════════════════════════════
     # TAB 2 — BACKEND APIs
@@ -942,7 +935,7 @@ with main:
         <div style="text-align:center; margin-bottom: 40px;">
             <div style="font-family:'Rajdhani',sans-serif; font-size:20px;
                         color:rgba(201,240,255,0.65); letter-spacing:2px; line-height:1.8;">
-                Open to <span style="color:#00ffe7;">internships</span>,
+                Open to <span style="color:#00ffe7;">contracts</span>,
                 <span style="color:#00ffe7;">freelance contracts</span>,
                 and <span style="color:#00ffe7;">collaborations</span>.<br>
                 Let's build something that matters.
@@ -964,8 +957,8 @@ with main:
             </div>
             <div class="contact-card">
                 <div class="contact-icon">◈</div>
-                <div class="contact-label">University</div>
-                <div class="contact-value">Egerton University<br>BSc. Computer Science</div>
+                <div class="contact-label">Specialisation</div>
+                <div class="contact-value">Backend APIs<br>Mobile & Desktop Apps</div>
             </div>
             <div class="contact-card">
                 <div class="contact-icon">◉</div>
@@ -980,8 +973,8 @@ with main:
         st.markdown("""
         <div class="highlight-box" style="text-align:center;">
             <div class="highlight-text" style="text-align:center;">
-                <strong style="color:#00ffe7;">Available for internships starting April 2026.</strong><br>
-                Backend development · Mobile apps · Data analytics · Full-stack systems
+                <strong style="color:#00ffe7;">Available for remote work &amp; contracts.</strong><br>
+                Backend APIs · Mobile Apps · Desktop Software · Data Analytics
             </div>
         </div>
         """, unsafe_allow_html=True)
